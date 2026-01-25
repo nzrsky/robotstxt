@@ -47,7 +47,7 @@ jobs:
           CIBW_ENVIRONMENT: "CMAKE_BUILD_PARALLEL_LEVEL=4"
           CIBW_ENVIRONMENT_MACOS: "CMAKE_BUILD_PARALLEL_LEVEL=4 MACOSX_DEPLOYMENT_TARGET=10.15"
 
-      - uses: actions/upload-artifact@v4
+      - uses: actions/upload-artifact@v6
         with:
           name: wheels-${{ matrix.os }}
           path: ./wheelhouse/*.whl
