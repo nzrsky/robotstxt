@@ -38,7 +38,7 @@ jobs:
           ctest --output-on-failure -C ${{ matrix.build_type }}
 
       - name: Upload library artifacts
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v7
         with:
           name: librobots-${{ matrix.os }}-${{ matrix.build_type }}
           path: |
